@@ -1,0 +1,38 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"SemVersion": "1.0.0",
+	"GameVersion": ">=520140",
+	"FriendlyName": "FICSIT Exosuit Cheap",
+	"Description": "An addon for FICSIT Exosuit for a lighter grind: the suit unlocks at Tier 1, Mk.2 at Tier 3 and flight at Tier 5, and everything costs about a quarter as much, in easier parts.",
+	"Category": "Modding",
+	"CreatedBy": "Swift",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "FicsitExosuitCheap",
+			"Type": "Runtime",
+			"LoadingPhase": "PostDefault"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "SML",
+			"Enabled": true,
+			"SemVersion": "^3.12.1"
+		},
+		{
+			"Name": "FicsitPowerArmor",
+			"Enabled": true,
+			"SemVersion": "^1.1.0"
+		}
+	]
+}
