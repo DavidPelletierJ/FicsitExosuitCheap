@@ -29,6 +29,7 @@ All 88 research cost less and take a quarter of the time. The first ones use Tie
 
 - **You can add it to an existing save.** Milestones and research you already finished stay finished. If you finished Mk.2 or Mk.3 before adding it, the modules it moves there unlock a few seconds after loading.
 - **Finish a half-paid milestone first.** The parts it asks for change, so parts you already paid in may not count.
+- **Too cheap for you?** FICSIT Exosuit 1.2.0 and newer has an Item cost slider in its settings (Mods menu). It raises this addon's costs too.
 - **You can remove it again.** What you unlocked should stay, and the rest goes back to the normal costs.
 - **Back up your save** before adding or removing any mod, this one included.
 - Multiplayer and dedicated servers **haven't been tested yet**.
