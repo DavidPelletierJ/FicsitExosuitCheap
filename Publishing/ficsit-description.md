@@ -1,6 +1,6 @@
 # FICSIT Exosuit Cheap
 
-An addon for [FICSIT Exosuit](https://github.com/DavidPelletierJ/FicsitExosuit) for players who want the suit without the long grind. Everything unlocks earlier and costs about a quarter as much, in easier parts. The suit, its modules and their strength stay the same.
+An addon for [FICSIT Exosuit](https://ficsit.app/mod/AHdcFULTFRW7Bq) for players who want the suit without the long grind. Everything unlocks earlier and costs about a quarter as much, in easier parts. The suit, its modules and their strength stay the same.
 
 **Needs FICSIT Exosuit 1.1.0 or newer.** Satisfactory Mod Manager installs it for you.
 
@@ -32,8 +32,9 @@ All 88 research cost less and take a quarter of the time. The first ones use Tie
 - **Too cheap for you?** FICSIT Exosuit 1.2.0 and newer has an Item cost slider in its settings (Mods menu). It raises this addon's costs too.
 - **You can remove it again.** What you unlocked should stay, and the rest goes back to the normal costs.
 - **Back up your save** before adding or removing any mod, this one included.
-- Multiplayer and dedicated servers **haven't been tested yet**.
+- Works in multiplayer and on **Windows dedicated servers**. With FICSIT Exosuit 1.3.0 or newer, everyone gets the host's Item cost setting.
 
 ## Changelog
 
+- **1.0.1:** Builds for Windows dedicated servers. Tested in multiplayer.
 - **1.0.0:** First release.
